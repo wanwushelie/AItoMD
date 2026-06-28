@@ -17,7 +17,7 @@
 - 原生 Java + XML 开发，无第三方依赖
 - 使用 `ACTION_CREATE_DOCUMENT` 系统 Intent 选择保存位置
 - 剪贴板 `ClipboardManager` 读取复制内容
-- ProGuard 混淆 + 资源压缩，APK 体积约 500KB
+- ProGuard 混淆 + 资源压缩，APK 体积约 47.82KB
 
 ## 环境要求
 
